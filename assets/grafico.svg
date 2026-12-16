@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="880" height="420" fill="#0a0a12"/>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<text x="40" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="url(#g)">ARA 219 — progresso dos projetos</text>
+<text x="40" y="76" font-family="sans-serif" font-size="15" fill="#c4b5fd">Ateliê Margem · média de 51% · próximo marco: Festival de Bolso em 3 dias</text>
+<text x="40" y="140" font-family="sans-serif" font-size="15" fill="#f5f3ff">Festival de Bolso</text>
+<rect x="300" y="120" width="430" height="26" rx="13" fill="#1e1e2e"/>
+<rect x="300" y="120" width="86" height="26" rx="13" fill="#f472b6"/>
+<text x="746" y="140" font-family="sans-serif" font-size="16" fill="#f5f3ff">20%</text>
+<text x="40" y="208" font-family="sans-serif" font-size="15" fill="#f5f3ff">Zine Coletivo nº 3</text>
+<rect x="300" y="188" width="430" height="26" rx="13" fill="#1e1e2e"/>
+<rect x="300" y="188" width="194" height="26" rx="13" fill="#a78bfa"/>
+<text x="746" y="208" font-family="sans-serif" font-size="16" fill="#f5f3ff">45%</text>
+<text x="40" y="276" font-family="sans-serif" font-size="15" fill="#f5f3ff">Mural da Praça</text>
+<rect x="300" y="256" width="430" height="26" rx="13" fill="#1e1e2e"/>
+<rect x="300" y="256" width="344" height="26" rx="13" fill="#38bdf8"/>
+<text x="746" y="276" font-family="sans-serif" font-size="16" fill="#f5f3ff">80%</text>
+<text x="40" y="344" font-family="sans-serif" font-size="15" fill="#f5f3ff">Curta da Feira</text>
+<rect x="300" y="324" width="430" height="26" rx="13" fill="#1e1e2e"/>
+<rect x="300" y="324" width="258" height="26" rx="13" fill="#a3e635"/>
+<text x="746" y="344" font-family="sans-serif" font-size="16" fill="#f5f3ff">60%</text>
+</svg>
