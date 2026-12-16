@@ -1,0 +1,8 @@
+{
+  "coletivo": "Ateliê Margem",
+  "projetos": [
+    { "titulo": "Mural da Praça", "papel": "pintura", "responsavel": "Sofia", "progresso": 80, "prazo_dias": 6, "colaboradores": ["Sofia", "Igor", "Malu"], "nota": "andaime reservado" },
+    { "titulo": "Zine Coletivo nº 3", "papel": "editorial", "responsavel": "Igor", "progresso": 45, "prazo_dias": 4, "colaboradores": ["Igor", "Sofia"], "nota": "faltam duas páginas" },
+    { "titulo": "Festival de Bolso", "papel": "produção", "responsavel": "Theo", "progresso": 20, "prazo_dias": 3, "colaboradores": ["Theo", "Igor"], "nota": "palco sem confirmação" }
+  ]
+}
